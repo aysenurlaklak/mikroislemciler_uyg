@@ -1,0 +1,19 @@
+# ===== Atmel / Microchip Studio =====
+.vs/
+Debug/
+Release/
+*/Debug/
+*/Release/
+
+# Build files
+*.hex
+*.elf
+*.map
+*.lss
+*.obj
+*.tmp
+
+# User-specific
+*.atsuo
+*.atsln
+*.user
